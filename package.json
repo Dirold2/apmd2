@@ -1,6 +1,6 @@
 {
   "name": "apmd2",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "description": "A Node.js wrapper for the Apple API (Unofficial) http://apple.com",
   "keywords": [
     "api",
@@ -44,17 +44,17 @@
     "test:new-releases": "node --import tsx --test tests/new-releases.ts"
   },
   "dependencies": {
-    "hcacher": "^0.3.1",
-    "hyperttp": "^0.7.10",
-    "node-html-parser": "^9.0.7"
+    "hcacher": "^0.3.2",
+    "hyperttp": "^0.8.1",
+    "node-html-parser": "^9.0.14"
   },
   "devDependencies": {
     "@dirold2/dev-tools": "^1.1.3",
     "@types/node": "^26.6.11",
     "chalk": "^6.0.1",
     "dotenv-cli": "^11.1.0",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
